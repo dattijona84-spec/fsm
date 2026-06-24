@@ -1,0 +1,27 @@
+# Local credentials
+.env
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Experiment outputs
+results/
+output/
+fsm/
+datasets/psmbench/output/
+datasets/psmbench/fsm/
+scripts/our_method/temp.txt
+
+# IDE and OS files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Notebook and coverage artifacts
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
